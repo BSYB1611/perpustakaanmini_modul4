@@ -28,4 +28,8 @@ class LibraryViewModel : ViewModel() {
             current.copy(favoriteIds = nextIds)
         }
     }
+
+    fun toggleOnlyAvailable() {
+        _uiState.update { current -> current.copy(onlyAvailable = !current.onlyAvailable) }
+    }
 }
